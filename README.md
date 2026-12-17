@@ -1,6 +1,6 @@
 # Violence Against Children in Europe
 
-**Tools of Data Science — Workshop, 17 December 2026**
+
 
 Analysis of recorded violence, sexual exploitation and human trafficking affecting children in Germany, Spain and Italy using four Eurostat datasets. We examine annual trends, age and sex breakdowns, and how the selection of countries and comparison periods affects the results.
 
