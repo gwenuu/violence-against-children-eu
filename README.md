@@ -1,6 +1,6 @@
 # Violence Against Children in Europe
 
-
+**By Matija Stojiljkovic, Rina Fetiu , Ariadna Cornouhova, Danylo Krot -> Team(Tomato)
 
 Analysis of recorded violence, sexual exploitation and human trafficking affecting children in Germany, Spain and Italy using four Eurostat datasets. We examine annual trends, age and sex breakdowns, and how the selection of countries and comparison periods affects the results.
 
